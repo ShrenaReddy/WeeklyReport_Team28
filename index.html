@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weekly Report System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div style="display:flex; justify-content:space-between; align-items:center; padding:10px;">
+  
+  <h1>Weekly Report System</h1>
+
+  <div>
+    <!-- USER INFO -->
+    <p id="userInfo" style="margin:0;"></p>
+
+    <!-- LOCK STATUS -->
+    <p id="lockStatus" style="margin:0; color:red;"></p>
+
+    <!-- LOGOUT -->
+    <button onclick="logout()">Logout</button>
+  </div>
+
+</div>
+
+<hr>
+
+<!-- SECTIONS -->
+<div id="sections-container">
+  <!-- Sections injected by JS -->
+</div>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>

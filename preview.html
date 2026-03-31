@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekly Report Preview</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      background: #f4f6f9;
+      padding: 20px;
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    button {
+      padding: 10px 15px;
+      margin: 10px;
+      border: none;
+      background: #2e86de;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1b4f72;
+    }
+
+    #previewData {
+      white-space: pre-wrap;
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 20px;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      background: white;
+      margin-top: 20px;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      text-align: center;
+    }
+
+    th {
+      background: #2e86de;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>Weekly Report Preview</h2>
+
+  <!-- DOWNLOAD BUTTON -->
+  <button onclick="downloadPDF()">Download as PDF</button>
+
+  <!-- TEXT REPORT -->
+  <pre id="previewData"></pre>
+
+  <!-- TABLE REPORT (OPTIONAL VIEW) -->
+  <div id="tableReport"></div>
+
+  <script type="module" src="app.js"></script>
+
+</body>
+
+</html>
